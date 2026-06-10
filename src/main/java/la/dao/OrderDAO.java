@@ -119,7 +119,7 @@ public class OrderDAO {
 			    st.setInt(1, orderNumber);
 			    st.setInt(2, item.getCode());
 			    st.setInt(3, item.getQuantity());
-			    st.executeUpdate();
+			    st.executeUpdate();//itemの数だけSQLを実行する
 			}
 			return orderNumber;
         } catch (SQLException e) {

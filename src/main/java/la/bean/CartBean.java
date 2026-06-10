@@ -5,6 +5,7 @@ import java.util.List;
 
 public class CartBean {
     private List<ItemBean> items = new ArrayList<ItemBean>();
+    //CartBeanで、listをラップしている(使い勝手のいいものに変えてる)
 
     public CartBean() {
     }
