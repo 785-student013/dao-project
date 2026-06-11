@@ -4,7 +4,7 @@
 
 <a href="/dao-project/ShowItemServlet?action=top">ようこそ</a>|
 <c:forEach items="${categories}" var="category">
-<a href="/dao-project/ShowItemServlet?action=list&code=${category.code}">${category.name}</a>|
+<a href="/dao-project/ShowItemServlet?action=list&categorycode=${category.code}&sheet=1">${category.name}</a>|
 </c:forEach>
 
 <a href="/dao-project/CartServlet?action=show">カートを見る</a>
